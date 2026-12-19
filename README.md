@@ -48,6 +48,7 @@ Nested JSON keys are joined with `/` separators (e.g., `brand/accent`).
 - Hex: `#rgb`, `#rrggbb`, `#rrggbbaa`
 - RGB: `rgb(255, 128, 0)`
 - RGBA: `rgba(255, 128, 0, 0.5)`
+- OKLCH: `oklch(0.7 0.15 180)`, `oklch(70% 0.15 180deg / 0.5)`
 
 ## Duplicate Handling
 
